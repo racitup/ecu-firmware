@@ -1,0 +1,6 @@
+# Ignore everything
+*
+
+# Except zip files
+!*.zip
+!.gitignore
