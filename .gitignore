@@ -4,3 +4,4 @@
 # Except zip files
 !*.zip
 !.gitignore
+!README.md
