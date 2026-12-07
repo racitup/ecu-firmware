@@ -11,7 +11,7 @@ The files distributed herein are completely unverified and come without warranty
 
 These files could cause your vehicle to malfunction, be unsafe or become completely unusable. This damage may be irreversible.
 
-Changing your vehicle software may also breach laws in your country - please check.
+Changing your vehicle software may also breach laws in your country and invalidate your insurance - please check.
 
 The author and wider community bears no liability for any damage caused or laws breached through
 the use of the files contained herein.
