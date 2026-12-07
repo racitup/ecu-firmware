@@ -4,6 +4,21 @@
 
 A separate project to share firmwares captured using OpenMPPS
 
+
+### IMPORTANT Disclaimer
+
+The files distributed herein are completely unverified and come without warranty of any kind.
+
+These files could cause your vehicle to malfunction, be unsafe or become completely unusable. This damage may be irreversible.
+
+Changing your vehicle software may also breach laws in your country - please check.
+
+The author and wider community bears no liability for any damage caused or laws breached through
+the use of the files contained herein.
+
+Use this software and the files distributed at your own risk.
+
+
 ## Sharing Files - Copyright!
 
 Please make sure you have the copyright for the files you upload!
