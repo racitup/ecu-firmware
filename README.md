@@ -4,6 +4,18 @@
 
 A separate project to share firmwares captured using OpenMPPS
 
+## Sharing Files - Copyright!
+
+Please make sure you have the copyright for the files you upload!
+
+We bear no responsibility for helping you distribute files you have obtained for other places
+who do not give you licence to distibute their property. Check the licencing permissions.
+
+Files will not be accepted until you can prove ownership of the ECU it came from.
+
+Please share your vehicle ECU originals which should be a good resource for people wanting to restore factory operation.
+
+
 ## Naming Rules
 
 - Only zipped binaries are acceptable
@@ -16,4 +28,4 @@ A separate project to share firmwares captured using OpenMPPS
 	- `_stage1.zip`
     - `_egroff.zip`
 	- `_dpfoff.zip`
-- Even better, include a jpg/png image of the ECU in the zip file
+- ** Essential **: include a jpg/png image of the ECU in the zip file to prove you own the ECU and therefore the firmware.
