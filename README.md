@@ -39,6 +39,7 @@ Firmware will **NOT** be accepted until you can prove ownership of the ECU it ca
     - OEM Make (and preferably model, year and engine)
 	- ECU Make & Model
 	- OEM part number
+	- An example: `Suzuki_Swift_2013_1300_Marelli_MultijetMJD8DS_33920-60P01_org.zip`
 - Indicate if the firmware has been modified, some suggested examples:
 	- `_stage1.zip`
     - `_egroff.zip`
