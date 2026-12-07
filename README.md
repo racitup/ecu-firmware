@@ -2,7 +2,9 @@
 
 # OpenMPPS - Firmware
 
-A separate project to share firmwares captured using OpenMPPS
+A separate project to share firmwares captured using OpenMPPS.
+
+Please share your vehicle ECU originals which should be a good resource for people wanting to restore factory operation.
 
 
 ### IMPORTANT Disclaimer
@@ -27,8 +29,6 @@ We bear no responsibility for helping you distribute files you have obtained fro
 who do not give you licence to distribute their property. Check their licencing permissions.
 
 Firmware will **NOT** be accepted until you can prove ownership of the ECU it came from.
-
-Please share your vehicle ECU originals which should be a good resource for people wanting to restore factory operation.
 
 
 ## Naming Rules
